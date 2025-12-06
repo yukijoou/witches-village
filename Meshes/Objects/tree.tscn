@@ -1,0 +1,18 @@
+[gd_scene load_steps=3 format=3 uid="uid://ciwr1qxlq0ix"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_p0rpy"]
+albedo_color = Color(0.30803984, 0.13665786, 1.2032687e-07, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_lprsq"]
+albedo_color = Color(0.17727992, 0.60260266, 5.7756904e-07, 1)
+
+[node name="Node3D" type="Node3D"]
+
+[node name="CSGCylinder3D" type="CSGCylinder3D" parent="."]
+sides = 6
+material = SubResource("StandardMaterial3D_p0rpy")
+
+[node name="CSGSphere3D" type="CSGSphere3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.565, 0)
+radius = 1.23
+material = SubResource("StandardMaterial3D_lprsq")

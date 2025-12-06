@@ -1,0 +1,13 @@
+[gd_scene load_steps=3 format=3 uid="uid://dowlyv5pv41lb"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_v1q5o"]
+albedo_color = Color(0.18279003, 0.54, 0.1026, 1)
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_pcwuq"]
+material = SubResource("StandardMaterial3D_v1q5o")
+size = Vector2(1, 1)
+
+[node name="Meshes" type="Node3D"]
+
+[node name="BasicGround" type="MeshInstance3D" parent="."]
+mesh = SubResource("PlaneMesh_pcwuq")

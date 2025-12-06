@@ -1,0 +1,49 @@
+[gd_scene load_steps=8 format=3 uid="uid://chihn46jtsdrq"]
+
+[ext_resource type="Script" uid="uid://di2q0u801chum" path="res://Scripts/camera.gd" id="1_h2yge"]
+[ext_resource type="MeshLibrary" uid="uid://d0djobwafgc1q" path="res://groundmeshes.tres" id="1_ig7tw"]
+[ext_resource type="MeshLibrary" uid="uid://bprhyp7lqh1nw" path="res://objectmeshes.tres" id="2_0xm2m"]
+[ext_resource type="ArrayMesh" uid="uid://biyegvd83mid5" path="res://Meshes/Objects/stars.obj" id="4_1bvp3"]
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_1bvp3"]
+
+[sub_resource type="Sky" id="Sky_lquwl"]
+sky_material = SubResource("ProceduralSkyMaterial_1bvp3")
+
+[sub_resource type="Environment" id="Environment_1bvp3"]
+background_mode = 2
+background_color = Color(0.07310001, 0.26939505, 0.43, 1)
+sky = SubResource("Sky_lquwl")
+
+[node name="Node3D" type="Node3D"]
+
+[node name="Camera3D" type="Camera3D" parent="."]
+transform = Transform3D(0.7071068, -0.29883626, 0.6408564, 0, 0.9063078, 0.42261827, -0.7071068, -0.29883626, 0.6408564, 6.0209465, 6.0761724, 6.0516467)
+environment = SubResource("Environment_1bvp3")
+projection = 1
+size = 3.54
+script = ExtResource("1_h2yge")
+
+[node name="MapBase" type="GridMap" parent="."]
+mesh_library = ExtResource("1_ig7tw")
+cell_size = Vector3(1, 1, 1)
+data = {
+"cells": PackedInt32Array(65535, 0, 0, 0, 0, 0, 1, 0, 0, 2, 0, 0, 2, 1, 0, 1, 1, 0, 0, 1, 0, 65535, 1, 0, 65535, 2, 0, 0, 2, 0, 1, 2, 0, 2, 2, 0, 65535, 65535, 0, 0, 65535, 0, 1, 65535, 0, 2, 65535, 0, 65534, 65535, 0, 65534, 0, 0, 65534, 1, 0, 65534, 2, 0, 65534, 65534, 0, 65535, 65534, 0, 0, 65534, 0, 1, 65534, 0, 2, 65534, 0, 2, 65533, 0, 3, 65533, 0, 3, 65534, 0, 3, 65535, 0, 3, 0, 0, 3, 1, 0, 3, 2, 0, 2, 3, 0, 1, 3, 0, 0, 3, 0, 65535, 3, 0, 65534, 3, 0, 3, 3, 0, 1, 65533, 0, 0, 65533, 0, 0, 65532, 0, 65535, 65532, 0, 65534, 65532, 0, 65533, 65532, 0, 65532, 65532, 0, 65532, 65533, 0, 65533, 65533, 0, 65534, 65533, 0, 65535, 65533, 0, 0, 65531, 0, 1, 65531, 0, 2, 65531, 0, 2, 65532, 0, 3, 65532, 0, 1, 65530, 0, 0, 65530, 0, 1, 65532, 0, 65532, 65534, 0, 65532, 65535, 0, 65533, 65535, 0, 65533, 65534, 0, 65532, 0, 0, 65533, 1, 0, 65533, 0, 0, 65532, 1, 0, 65533, 2, 0, 65532, 2, 0, 65533, 3, 0, 65532, 3, 0)
+}
+
+[node name="WorldObjects" type="GridMap" parent="."]
+mesh_library = ExtResource("2_0xm2m")
+cell_size = Vector3(1, 1, 1)
+data = {
+"cells": PackedInt32Array(65535, 65535, 0, 65535, 0, 0)
+}
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="."]
+transform = Transform3D(-0.068015285, 0.9874842, -0.14229868, 0, 0.14262897, 0.98977625, 0.9976843, 0.067319915, -0.00970095, -7.158442, 4.875456, 6.0210595)
+light_specular = 1.5
+shadow_enabled = true
+directional_shadow_max_distance = 1024.0
+
+[node name="Player" type="MeshInstance3D" parent="."]
+transform = Transform3D(0.70710677, 0.70710677, 0, 3.090862e-08, -3.090862e-08, -1, -0.70710677, 0.70710677, -4.371139e-08, 0.5, 0.85, 0.5)
+mesh = ExtResource("4_1bvp3")

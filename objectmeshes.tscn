@@ -1,0 +1,9 @@
+[gd_scene load_steps=2 format=3 uid="uid://dqemyf4qdo7oo"]
+
+[ext_resource type="ArrayMesh" uid="uid://depammpgny18n" path="res://Meshes/Objects/tree low poly.obj" id="1_we78f"]
+
+[node name="ObjectMeshes" type="Node3D"]
+
+[node name="Tree1" type="MeshInstance3D" parent="."]
+transform = Transform3D(0.55, 0, 0, 0, 0.55, 0, 0, 0, 0.55, 0, 0, 0)
+mesh = ExtResource("1_we78f")

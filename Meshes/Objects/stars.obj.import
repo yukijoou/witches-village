@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://biyegvd83mid5"
+path="res://.godot/imported/stars.obj-de9c6e3fe05b445079f36ab3b0761c29.mesh"
+
+[deps]
+
+files=["res://.godot/imported/stars.obj-de9c6e3fe05b445079f36ab3b0761c29.mesh"]
+
+source_file="res://Meshes/Objects/stars.obj"
+dest_files=["res://.godot/imported/stars.obj-de9c6e3fe05b445079f36ab3b0761c29.mesh", "res://.godot/imported/stars.obj-de9c6e3fe05b445079f36ab3b0761c29.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false
